@@ -1,0 +1,10 @@
+[package]
+name = "ngs_silero_tts_rs"
+version = "0.1.0"
+edition = "2024"
+description = "Порт Silero TTS v5 (русский) на Rust: инференс через ONNX Runtime"
+
+[dependencies]
+ort = "=2.0.0-rc.12"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
